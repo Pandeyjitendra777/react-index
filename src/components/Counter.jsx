@@ -15,7 +15,7 @@ function Counter() {
     <>
       <div>
         <h4>Adding Value: {counter}</h4>
-        <button className="bg-red-500 p-2 rounded ml-1" onClick={addValue}>
+        <button className="bg-blue-400 rounded p-2 ml-1" onClick={addValue}>
           Add value
         </button>
         <h5>Decresing Value: {remove}</h5>
