@@ -1,25 +1,28 @@
 import React from "react";
+import { Link } from "react-router";
 function Header() {
-  const title = "React JS";
+  const title = "Coder";
   return (
     <>
       <div className="py-3">
-        <h2 className="">Hello {title} is a best library to learn</h2>
+        <h2 className="">Hello {title} some UI changes are there projet.</h2>
         <div className="list-items flex justify-between p-2 bg-green-300">
-          <ul className="flex items-center">
-            <li className="m-3">
-              <a href="#">Home</a>
-            </li>
-            <li className="m-3">
-              <a href="#">Services</a>
-            </li>
-            <li className="m-3">
-              <a href="#">About Us</a>
-            </li>
-            <li className="m-3">
-              <a href="#">Contact Us</a>
-            </li>
-          </ul>
+          <div className="flex items-center">
+            <nav>
+              <Link to="/home" className="mr-4">
+                Home
+              </Link>
+              <Link to="/service" className="mr-4">
+                Service
+              </Link>
+              <Link to="/about" className="mr-4">
+                About
+              </Link>
+              <Link to="contact" className="mr-4">
+                Contact
+              </Link>
+            </nav>
+          </div>
           <div>
             <button className="rounded-2xl bg-blue-400 text-white p-2 w-16 m-2 cursor-pointer">
               LogIn
@@ -38,3 +41,5 @@ export default Header;
 // component: it is a reusable piece of UI. it helps us to devide the UI into small independent parts.
 // functional component: it is a javascript function that return JSX.
 // JSX: it stands for javascriot XML or where we can write html and javascript together.
+
+// react router: it is used for navigation between pages in react single page application.

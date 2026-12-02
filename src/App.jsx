@@ -1,27 +1,30 @@
 import { useState } from "react";
 import "./App.css";
 import Header from "./components/Header/Header";
+import Home from "./components/Home";
+import Service from "./components/Service";
+import About from "./components/About";
+import Contact from "./components/Contact";
 import Counter from "./components/Counter";
 import Properties from "./components/Properties";
 import Colorchanger from "./components/Colorchanger";
+import { Routes, Route } from "react-router";
 function App() {
+  let firstName = "React";
+  let heading = "Javascript";
   return (
-    <div className="">
-      <h4 className="bg-green-300"></h4>
-      <Header />
-      {/* <div className="bg-gray-300 p-2 my-4">
-        PROJECT-1 : COUNTER PROJECT
-        <Counter />
-      </div>
-      <div className="bg-gray-300 p-2 my-4">
-        PROJECT-2 : PROPS PROJECT
-        <Properties userName="javascript" />
-      </div>
-      <div className="bg-gray-300 p-2 my-4">
-        PROJECT-3 : COLOR CHANGER PROJECT
-        <Colorchanger />
-      </div> */}
-    </div>
+    <>
+      <Header name=""></Header>
+      <Routes>
+        <Route path="/home" element={<Home />} />
+        <Route path="/service" element={<Service />} />
+        <Route
+          path="/about"
+          element={<About name={firstName} title={heading} />}
+        />
+        <Route path="/contact" element={<Contact />} />
+      </Routes>
+    </>
   );
 }
 
@@ -36,3 +39,4 @@ export default App;
 // jab bhi result setState me hota he tab component re-render hota he.
 // used to create single page application.
 // currently most widely used JS library for front-end devlopment.
+// props: props are used to data from parent to child.
